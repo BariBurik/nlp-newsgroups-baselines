@@ -17,7 +17,7 @@ from matplotlib import pyplot as plt
 
 checkpoint = torch.load("../models/nlp_embidded.pt")
 history = checkpoint["history"]
-vocab_size = checkpoint["vocab_size"]
+vocab_size = checkpoint['config']["vocab_size"]
 word_to_id = checkpoint["word_to_id"]
 id_to_word = checkpoint["id_to_word"]
 
